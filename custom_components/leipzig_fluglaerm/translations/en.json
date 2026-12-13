@@ -1,0 +1,1 @@
+{"config":{"step":{"user":{"title":"Leipzig aircraft noise","description":"Fetch daily DFLD statistics for Gundorf and Lindenthal every 15 minutes?"}},"abort":{"already_configured":"These monitoring stations are already configured."}}}

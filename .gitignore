@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+AGENTS.md
+.DS_Store

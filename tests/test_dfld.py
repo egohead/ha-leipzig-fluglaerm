@@ -24,3 +24,10 @@ class DailyTest(unittest.TestCase):
                      self.html.replace("<td>58</td>", ""), self.html.replace("Σ", "Summe")):
             with self.assertRaises(ValueError):
                 parse_daily(html, "055", self.day)
+
+    def test_strict_thresholds_and_shared_maximum(self):
+        from custom_components.leipzig_fluglaerm.dfld import flagged_hours
+        events = [("05:59:59", 60), ("06:00:00", 70), ("21:59:59", 71),
+                  ("22:00:00", 61), ("22:30:00", 61), ("23:00:00", None)]
+        self.assertEqual(flagged_hours(events), {21: (71,70), 22: (61,60)})
+        self.assertEqual(flagged_hours([], 40, 40), {})

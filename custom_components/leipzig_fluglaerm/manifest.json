@@ -9,6 +9,9 @@
   "integration_type": "service",
   "iot_class": "cloud_polling",
   "requirements": [],
-  "version": "1.0.0",
-  "issue_tracker": "https://github.com/egohead/ha-leipzig-fluglaerm/issues"
+  "version": "1.2.0",
+  "issue_tracker": "https://github.com/egohead/ha-leipzig-fluglaerm/issues",
+  "dependencies": [
+    "panel_custom"
+  ]
 }

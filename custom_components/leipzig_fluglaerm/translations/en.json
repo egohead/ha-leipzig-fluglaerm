@@ -1,1 +1,30 @@
-{"config":{"step":{"user":{"title":"Leipzig aircraft noise","description":"Fetch daily DFLD statistics for Gundorf and Lindenthal every 15 minutes?"}},"abort":{"already_configured":"These monitoring stations are already configured."}}}
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Leipzig aircraft noise",
+        "description": "Fetch daily DFLD statistics for Gundorf and Lindenthal every 15 minutes? Alerts above 70 dB(A) by day or 60 dB(A) at night. Adjust thresholds and stations in options."
+      }
+    },
+    "abort": {
+      "already_configured": "These monitoring stations are already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Monitoring stations",
+        "description": "Only selected stations are fetched and displayed for all users. These personal thresholds are not legal limits.",
+        "data": {
+          "stations": "Monitoring stations",
+          "day_db": "Review threshold 06–22 (dB(A))",
+          "night_db": "Review threshold 22–06 (dB(A))",
+          "notify": "Home Assistant notifications"
+        }
+      }
+    },
+    "error": {
+      "choose_one": "Select at least one station."
+    }
+  }
+}

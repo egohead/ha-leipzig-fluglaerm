@@ -1,1 +1,30 @@
-{"config":{"step":{"user":{"title":"Fluglärm Leipzig","description":"Die DFLD-Tagesstatistiken für Gundorf und Lindenthal alle 15 Minuten abrufen?"}},"abort":{"already_configured":"Diese Messstationen sind bereits eingerichtet."}}}
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Fluglärm Leipzig",
+        "description": "Die DFLD-Tagesstatistiken für Gundorf und Lindenthal alle 15 Minuten abrufen? Hinweise bei Stundenmaxima über 70 dB(A) tags oder 60 dB(A) nachts. Werte und Messpunkte sind anpassbar."
+      }
+    },
+    "abort": {
+      "already_configured": "Diese Messstationen sind bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Messpunkte",
+        "description": "Nur ausgewählte Stationen werden abgerufen und angezeigt. Die Auswahl gilt für alle Nutzer. Prüfwerte sind persönliche Hinweise, keine gesetzlichen Grenzwerte.",
+        "data": {
+          "stations": "Messpunkte",
+          "day_db": "Prüfwert 06–22 Uhr (dB(A))",
+          "night_db": "Prüfwert 22–06 Uhr (dB(A))",
+          "notify": "Hinweise in Home Assistant"
+        }
+      }
+    },
+    "error": {
+      "choose_one": "Wähle mindestens eine Station."
+    }
+  }
+}
